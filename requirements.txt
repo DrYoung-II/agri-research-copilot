@@ -1,0 +1,65 @@
+streamlit
+langchain 
+langchain-core 
+langchain-community 
+langchain-ollama 
+langchain-chroma 
+chromadb 
+pypdf 
+langchain-text-splitters 
+pandas 
+numpy 
+scipy 
+scikit-learn 
+statsmodels 
+matplotlib 
+plotly
+
+
+
+# START
+
+# Create virtual environment:
+# 	python -m venv .venv
+
+# Actvate it:
+# 	.\.venv\Scripts\activate
+
+# Select the interpreter using - ctrl + shift + P
+#	choose "Python 3.11.9 (.venv)"
+
+# Install all dependencies with the following command:
+# 	python -m pip install -r requirements.txt
+
+# Check the Python version:
+# 	python --version
+
+# Ollama integration
+# 	from langchain_ollama import ChatOllama
+
+# Install an embedding model
+#	ollama pull nomic-embed-text
+
+# Set up Ollama, check version, list
+# 	ollama --version
+#	ollama list
+#	ollama run llama3.2
+
+# Test Ollama
+# 	'What is heat stress in cattle'
+
+
+# Run the application
+#	streamlit run app.py
+
+
+
+
+
+
+
+
+
+
+
+
